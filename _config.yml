@@ -64,6 +64,14 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: top-middle
+          title: Vice President, Model Development – BNY
+          # link: https://www.bny.com
+          quote: >
+            Bridging quantitative rigor with institutional financial risk modeling and AI-driven automation.
+            Skill set used: Python, Statistical Modeling, Machine Learning, Risk Modeling
+          description: | # this will include new lines to allow paragraphs
+            Led the development, validation, and enhancement of wholesale and credit risk models within the Model Development team. Applied statistical analysis, machine learning, and scientific computing to build robust quantitative frameworks, and drove AI-driven automation across modeling workflows to improve efficiency and analytical accuracy.
+      - layout: top-middle
         title: Can median house value be predicted based on population characteristics?
         link: https://www.stat.cmu.edu/capstoneresearch/fall2022/600files/poster4.pdf
         # link_text: Project Website
