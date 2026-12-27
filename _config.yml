@@ -56,8 +56,8 @@ additional_links:
 # about_title: About Me
 about_profile_image: images/profile1.jpg
 about_content: | # this will include new lines to allow paragraphs
-  I'm Arnab, a math grad student at the University of Pittsburgh, researching computational neuroscience with Dr. Bard Ermentrout. I specialized in pure mathematics during my MSc at IISER Bhopal, focusing on Algebra and Number Theory. 
-  Currently, I'm diving into data science and machine learning at CMU with Dr. Robert Kass. With experience teaching at several institutions, I've honed my teamwork and leadership skills. 
+  I'm Arnab, a quantitative modeler and researcher with a PhD in Mathematics from the University of Pittsburgh (where I researched computational neuroscience with Dr. Bard Ermentrout) and an MSc in Pure Mathematics from IISER Bhopal, focusing on Algebra and Number Theory.
+  Most recently, I served as a Vice President of Model Development at BNY, specializing in financial risk modeling, statistical analysis, machine learning, and AI-driven automation—building on my data science and machine learning work with Dr. Robert Kass at CMU. With experience teaching at several institutions, I've honed my teamwork and leadership skills.
   I pride myself on patiently <mark>teaching calculus</mark> to students and <mark>expertly deboning Bengali fish</mark> dishes.
 content:
   - title: Projects # Title for the section
