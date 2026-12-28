@@ -64,7 +64,7 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: top-middle
-        title: Vice President, Model Development – BNY
+        title: CRE and LGD model at BNY
       # link: https://www.bny.com
         quote: >
           Bridging quantitative rigor with institutional financial risk modeling and AI-driven automation.
