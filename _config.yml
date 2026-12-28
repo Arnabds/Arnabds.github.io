@@ -1,6 +1,6 @@
 # title: Arnab Dey Sarkar
 # #logo: /assets/img/headshot_circle.png
-# description: Graduate student at University of Pittsburgh
+# description: Vice President-Model Development, BNY
 # #show_downloads: true
 # theme: jekyll-theme-minimal
 
@@ -57,7 +57,7 @@ additional_links:
 about_profile_image: images/profile1.jpg
 about_content: | # this will include new lines to allow paragraphs
   I'm Arnab, a quantitative modeler and researcher with a PhD in Mathematics from the University of Pittsburgh (where I researched computational neuroscience with Dr. Bard Ermentrout) and an MSc in Pure Mathematics from IISER Bhopal, focusing on Algebra and Number Theory.
-  Most recently, I served as a Vice President of Model Development at BNY, specializing in financial risk modeling, statistical analysis, machine learning, and AI-driven automation—building on my data science and machine learning work with Dr. Robert Kass at CMU. With experience teaching at several institutions, I've honed my teamwork and leadership skills.
+  Most recently, I served as a Vice President of Model Development at BNY, specializing in financial risk modeling, statistical analysis, machine learning, and AI-driven automation. My passion for machine learning and data science began during my time working with Dr. Robert Kass at CMU. With experience teaching at several institutions, I've honed my teamwork and leadership skills.
   I pride myself on patiently <mark>teaching calculus</mark> to students and <mark>expertly deboning Bengali fish</mark> dishes.
 content:
   - title: Projects # Title for the section
